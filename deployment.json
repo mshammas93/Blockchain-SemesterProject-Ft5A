@@ -1,26 +1,34 @@
 {
   "network": "sepolia",
   "chainId": 11155111,
-  "deployedOn": "FILL: e.g. 2026-11-27",
-  "owner": "FILL: 0x... (Account 1 / deployer)",
+  "deployedOn": "2026-11-27",
+  "owner": "0xe77796F15F9a9BE4477B88e62C932446C14F0156",
   "compiler": {
-    "version": "0.8.28",
-    "optimizer": { "enabled": true, "runs": 200 },
+    "version": "0.8.28+commit.7893614a",
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
     "evmVersion": "cancun",
     "license": "MIT"
   },
   "contracts": {
     "NitroToken": {
-      "address": "FILL: 0x...",
-      "deployTx": "FILL: 0x...",
-      "etherscan": "FILL: https://sepolia.etherscan.io/address/0x..."
+      "address": "0xC223Ad0F3626dA716806D9b1112517369B57ae67",
+      "deployTx": "0xd9b825d055bb8f58b652e952c1e7d54f9367a186ac138381caf45a644c534411",
+      "gasUsed": 4957891,
+      "etherscan": "https://sepolia.etherscan.io/address/0xC223Ad0F3626dA716806D9b1112517369B57ae67#code"
     },
     "StreetRides": {
-      "address": "FILL: 0x...",
-      "constructorArgs": ["FILL: NitroToken address"],
-      "deployTx": "FILL: 0x...",
-      "etherscan": "FILL: https://sepolia.etherscan.io/address/0x..."
+      "address": "0xc2364a2035eaaE3e49C1DB7b7530320051A24C70",
+      "constructorArgs": [
+        "0xC223Ad0F3626dA716806D9b1112517369B57ae67"
+      ],
+      "deployTx": "0x4cead96a2c4d58512dba2874127dac392b1154be56b19307f6ffbd2d64206c40",
+      "gasUsed": 13885292,
+      "etherscan": "https://sepolia.etherscan.io/address/0xc2364a2035eaaE3e49C1DB7b7530320051A24C70#code"
     }
   },
-  "setGarageTx": "FILL: 0x... (NitroToken.setGarage(StreetRides address))"
+  "wiring": "NitroToken.setGarage(0xc2364a2035eaaE3e49C1DB7b7530320051A24C70) called by the owner on 2026-11-27",
+  "notes": "Deployed with Remix + MetaMask. Verified on Etherscan (single-file, optimizer 200 runs, EVM cancun)."
 }

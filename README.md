@@ -10,20 +10,20 @@
 
 ## Team
 
-| Name | Roll number | Role |
-| --- | --- | --- |
-| [FILL] | [FILL] | Contract lead: Solidity, tests, deployment, verification |
-| [FILL] | [FILL] | Frontend lead: HTML/CSS/JS, wallet flow, GitHub Pages |
-| [FILL] | [FILL] | Design and docs: theme, car art, README, demo |
+| Name | Roll number |
+| --- | --- |
+| Noor Minallah | 24i-5579 |
+| Ahmed Bilal | 24i-5675 |
+| Shammas Cheema | 24i-5598 |
 
 ## Live links
 
 | What | Link |
 | --- | --- |
-| Live dApp (GitHub Pages) | [FILL: https://<user>.github.io/midnight-drift-club/frontend/] |
-| NitroToken (NITRO) on Etherscan | [FILL: https://sepolia.etherscan.io/address/0x...] |
-| StreetRides (RIDE) on Etherscan | [FILL: https://sepolia.etherscan.io/address/0x...] |
-| Demo video | [FILL: Google Drive link] |
+| Live dApp (GitHub Pages) | [mshammas93.github.io/midnight-drift-club](https://mshammas93.github.io/midnight-drift-club/) |
+| Source code | [github.com/mshammas93/midnight-drift-club](https://github.com/mshammas93/midnight-drift-club) |
+| NitroToken (NITRO) on Etherscan | [0xC223Ad0F3626dA716806D9b1112517369B57ae67](https://sepolia.etherscan.io/address/0xC223Ad0F3626dA716806D9b1112517369B57ae67#code) |
+| StreetRides (RIDE) on Etherscan | [0xc2364a2035eaaE3e49C1DB7b7530320051A24C70](https://sepolia.etherscan.io/address/0xc2364a2035eaaE3e49C1DB7b7530320051A24C70#code) |
 
 ---
 
@@ -88,6 +88,7 @@ Midnight Drift Club is a street-racing scene that only comes alive after dark. N
 
 ```
 midnight-drift-club/
+├── index.html                redirects the GitHub Pages link to frontend/
 ├── contracts/
 │   ├── NitroToken.sol        ERC-20 currency
 │   └── StreetRides.sol       ERC-721 cars + game rules
@@ -130,7 +131,7 @@ npx hardhat coverage   # coverage report
 | Code coverage | **100%** statements, branches, functions and lines on both contracts |
 | Contract size | StreetRides 8.6 KB, NitroToken 2.7 KB (limit 24 KB) |
 | Deployment gas on Sepolia (Glamsterdam rules) | NitroToken 4.96 M, StreetRides 13.9 M (under the 16.7 M per-transaction cap) |
-| Sepolia end-to-end | [FILL: tested with two wallets on DATE] |
+| Sepolia end-to-end | Full game loop tested on Sepolia with two wallets on 28 Nov 2026: connect, claim, approve, buy, upgrade, race, send, account switch, disconnect/reconnect |
 
 ![Tests](screenshots/02-tests.png)
 ![Coverage](screenshots/03-coverage.png)
@@ -140,11 +141,11 @@ npx hardhat coverage   # coverage report
 | Field | Value |
 | --- | --- |
 | Network | Sepolia (chain ID 11155111) |
-| NitroToken | [FILL] |
-| StreetRides | [FILL] |
-| Owner / deployer | [FILL] |
+| NitroToken | `0xC223Ad0F3626dA716806D9b1112517369B57ae67` |
+| StreetRides | `0xc2364a2035eaaE3e49C1DB7b7530320051A24C70` |
+| Owner / deployer | `0xe77796F15F9a9BE4477B88e62C932446C14F0156` |
 | Compiler | 0.8.28, optimizer on (200 runs), EVM `cancun` |
-| Deployed on | [FILL] |
+| Deployed on | 27 Nov 2026 (gas used: NitroToken 4,957,891 · StreetRides 13,885,292) |
 
 Deployment order: NitroToken → StreetRides(NitroToken address) → `NitroToken.setGarage(StreetRides address)`. Both contracts are verified on Etherscan.
 
