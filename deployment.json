@@ -1,0 +1,26 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployedOn": "FILL: e.g. 2026-11-27",
+  "owner": "FILL: 0x... (Account 1 / deployer)",
+  "compiler": {
+    "version": "0.8.28",
+    "optimizer": { "enabled": true, "runs": 200 },
+    "evmVersion": "cancun",
+    "license": "MIT"
+  },
+  "contracts": {
+    "NitroToken": {
+      "address": "FILL: 0x...",
+      "deployTx": "FILL: 0x...",
+      "etherscan": "FILL: https://sepolia.etherscan.io/address/0x..."
+    },
+    "StreetRides": {
+      "address": "FILL: 0x...",
+      "constructorArgs": ["FILL: NitroToken address"],
+      "deployTx": "FILL: 0x...",
+      "etherscan": "FILL: https://sepolia.etherscan.io/address/0x..."
+    }
+  },
+  "setGarageTx": "FILL: 0x... (NitroToken.setGarage(StreetRides address))"
+}

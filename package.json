@@ -1,0 +1,19 @@
+{
+  "name": "midnight-drift-club",
+  "version": "1.0.0",
+  "description": "Midnight Drift Club: an underground street-racing dApp with the NITRO ERC-20 token and Street Rides ERC-721 cars (MG3012 final project).",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1"
+  }
+}
