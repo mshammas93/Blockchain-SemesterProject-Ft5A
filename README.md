@@ -4,7 +4,7 @@
 
 > MG3012 Blockchain Technology for Business · Final Project · BSFT 5th Semester (Fall 2026) · Instructor: Dr. Usama Arshad
 
-![Midnight Drift Club](screenshots/01-home.png)
+![Midnight Drift Club home page](screenshots/1_homePage.png)
 
 ---
 
@@ -133,8 +133,15 @@ npx hardhat coverage   # coverage report
 | Deployment gas on Sepolia (Glamsterdam rules) | NitroToken 4.96 M, StreetRides 13.9 M (under the 16.7 M per-transaction cap) |
 | Sepolia end-to-end | Full game loop tested on Sepolia with two wallets on 28 Nov 2026: connect, claim, approve, buy, upgrade, race, send, account switch, disconnect/reconnect |
 
-![Tests](screenshots/02-tests.png)
-![Coverage](screenshots/03-coverage.png)
+**Automated tests (31 passing)**
+
+![Tests, part 1](screenshots/2_tests_a.png)
+![Tests, part 2](screenshots/2_tests_b.png)
+
+**Coverage report (100%)**
+
+![Coverage, part 1](screenshots/3_coverage_a.png)
+![Coverage, part 2](screenshots/3_coverage_b.png)
 
 ## Deployment details
 
@@ -162,10 +169,22 @@ Deployment order: NitroToken → StreetRides(NitroToken address) → `NitroToken
 
 ## Screenshots
 
-| | |
+| Connect Wallet (MetaMask asks every time) | My Garage |
 | --- | --- |
-| ![Connect](screenshots/04-connect.png) | ![Garage](screenshots/05-garage.png) |
-| ![Race win](screenshots/06-race.png) | ![Etherscan](screenshots/07-etherscan.png) |
+| ![Connect Wallet](screenshots/4_Connect.png) | ![My Garage](screenshots/5_Garage.png) |
+
+**Street race result**
+
+![Race result](screenshots/6_Race.png)
+
+| Second player (Player 2) | |
+| --- | --- |
+| ![Player 2, view 1](screenshots/player2_a.png) | ![Player 2, view 2](screenshots/player2_b.png) |
+
+**Verified contracts on Sepolia Etherscan**
+
+![Etherscan, contract 1](screenshots/7_Etherscan_a.png)
+![Etherscan, contract 2](screenshots/7_etherscan_b.png)
 
 ## Credits
 
