@@ -20,8 +20,8 @@
 
 | What | Link |
 | --- | --- |
-| Live dApp (GitHub Pages) | [mshammas93.github.io/midnight-drift-club](https://mshammas93.github.io/midnight-drift-club/) |
-| Source code | [github.com/mshammas93/midnight-drift-club](https://github.com/mshammas93/midnight-drift-club) |
+| Live dApp (GitHub Pages) | [mshammas93.github.io/Blockchain-SemesterProject-Ft5A](https://mshammas93.github.io/Blockchain-SemesterProject-Ft5A/) |
+| Source code | [github.com/mshammas93/Blockchain-SemesterProject-Ft5A](https://github.com/mshammas93/Blockchain-SemesterProject-Ft5A) |
 | NitroToken (NITRO) on Etherscan | [0xC223Ad0F3626dA716806D9b1112517369B57ae67](https://sepolia.etherscan.io/address/0xC223Ad0F3626dA716806D9b1112517369B57ae67#code) |
 | StreetRides (RIDE) on Etherscan | [0xc2364a2035eaaE3e49C1DB7b7530320051A24C70](https://sepolia.etherscan.io/address/0xc2364a2035eaaE3e49C1DB7b7530320051A24C70#code) |
 
